@@ -2,7 +2,7 @@
 layout: releases
 version: 6.40.04
 release_date: 2026-08-27
-state: latest
+state:
 
 toc: true
 toc_sticky: true
