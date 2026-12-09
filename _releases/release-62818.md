@@ -10,6 +10,7 @@ sidebar:
   nav: "releases"
 ---
 
+This is the last patch of the 6.28 release series.
 
 ## Release Notes
 
