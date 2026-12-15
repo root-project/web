@@ -1,7 +1,7 @@
 ---
 layout: releases
 version: 6.42.02
-release_date: 2026-12-15
+release_date: 2026-12-16
 state:
 
 toc: true
