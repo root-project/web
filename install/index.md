@@ -23,12 +23,12 @@ The latest stable ROOT release is
 We distribute pre-compiled ROOT for several major Linux distributions as well as MacOS and (as a beta) Windows.
 The steps to install a pre-compiled binary are simple:
 
-1. Install all [required dependencies]({{'/install/dependencies' | relative_url}}) with the system package manager
+1. Install all [required dependencies]({{'/getroot/dependencies' | relative_url}}) with the system package manager
 2. [Download the release]({{'/install/all_releases' | relative_url}}) for the desired platform and ROOT version
 3. Unpack the archive
 4. Add the ROOT libraries and executables to your environment by sourcing the appropriate `thisroot.*` script. These setup scripts can be found in the ROOT binary release, in the `bin` directory.
 
-For example, on {% include root_stable_os %}, a user could execute the following bash commands to install ROOT v{% include root_stable_version %}, after installing all [required dependencies]({{'/install/dependencies' | relative_url}}):
+For example, on {% include root_stable_os %}, a user could execute the following bash commands to install ROOT v{% include root_stable_version %}, after installing all [required dependencies]({{'/getroot/dependencies' | relative_url}}):
 
 ```bash
 $ wget https://root.cern/download/{% include root_stable_sample %}
@@ -226,8 +226,8 @@ ROOT is available for Slackware 15.0 via [slackbuilds](https://slackbuilds.org/r
 You can install it either by following the official slackbuilds
 [HOWTO](https://slackbuilds.org/howto/), or via `sbopkg` (need to be installed in advance):
 ```sh
-sqg -p root -o root­queue   # Create a queue for ROOT with dependencies
-sbopkg -i rootqueue        # Install ROOT with it's dependencies
+sqg -p root -o root­queue   # Create a queue for ROOT with ies
+sbopkg -i rootqueue        # Install ROOT with it's ies
 ```
 Remember, that the official recommendation for all slackbuilds (including ROOT) is that you
 chose the FULL INSTALL for Slackware.
@@ -263,7 +263,7 @@ The same instructions as [for Linux](#nixos_nix_nixpkgs) apply when running on m
 If your platform mounts [CVMFS](https://cernvm.cern.ch/portal/filesystem){:target="\_blank"}
 ROOT is directly available via [LCG releases](http://lcginfo.cern.ch/){:target="\_blank"}.
 
-ROOT installations with minimal external dependencies are available for Fedora, Ubuntu, CentOS7 and MacOS at:
+ROOT installations with minimal external ies are available for Fedora, Ubuntu, CentOS7 and MacOS at:
 
 ```
 /cvmfs/sft.cern.ch/lcg/app/releases/ROOT/<version>/<platform>
@@ -281,7 +281,7 @@ Make sure you use your system's default compiler, just like this ROOT build.
 
 ## Complete environment
 
-ROOT, Geant4 and many other packages with all their dependencies are available as LCG _views_:
+ROOT, Geant4 and many other packages with all their ies are available as LCG _views_:
 
 ```
 /cvmfs/sft.cern.ch/lcg/views/LCG_<version>/<platform>
@@ -322,14 +322,14 @@ For more instructions on running root's docker image, visit the **Get Started** 
 
 Users with a CERN computing account can simply connect to `lxplus.cern.ch` via SSH and start `root`: the latest stable version is installed as a normal system package.
 
-Note that certain features (e.g. multi-threading capabilities) are not available on `lxplus.cern.ch` (or, equivalently, `lxplus7.cern.ch`) due to incompatible versions of certain ROOT dependencies on CentOS7. You can use `lxplus8.cern.ch` to get access to CentOS8, where this limitation is not present.
+Note that certain features (e.g. multi-threading capabilities) are not available on `lxplus.cern.ch` (or, equivalently, `lxplus7.cern.ch`) due to incompatible versions of certain ROOT ies on CentOS7. You can use `lxplus8.cern.ch` to get access to CentOS8, where this limitation is not present.
 
 # Build from source
 
 In case no other installation method is available, or if you want full control over the options ROOT is built with,
-it is possible to compile ROOT from source. See [Building ROOT from source]({{'/install/build_from_source' | relative_url}}) for detailed instructions.
+it is possible to compile ROOT from source. See [Building ROOT from source]({{'/getroot/build_from_source' | relative_url}}) for detailed instructions.
 
-As a quick summary, after installing all [required dependencies]({{'/install/dependencies' | relative_url}}), ROOT can be compiled with these commands on most UNIX-like systems:
+As a quick summary, after installing all [required dependencies]({{'/getroot/dependencies' | relative_url}}), ROOT can be compiled with these commands on most UNIX-like systems:
 
 ```bash
 # The latest stable branch gets updated automatically on each release.
