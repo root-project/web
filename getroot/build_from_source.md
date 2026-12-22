@@ -18,7 +18,7 @@ If you are a CMake novice, start on [Basic CMake usage]({{'/install/basic_cmake'
 
 ## Preparation
 
-Make sure you have installed all [required dependencies]({{'/install/dependencies' | relative_url}}) before building ROOT.
+Make sure you have installed all [required dependencies]({{'/getroot/dependencies' | relative_url}}) before building ROOT.
 
 ## Quick start
 
