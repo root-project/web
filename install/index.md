@@ -226,8 +226,8 @@ ROOT is available for Slackware 15.0 via [slackbuilds](https://slackbuilds.org/r
 You can install it either by following the official slackbuilds
 [HOWTO](https://slackbuilds.org/howto/), or via `sbopkg` (need to be installed in advance):
 ```sh
-sqg -p root -o root­queue   # Create a queue for ROOT with ies
-sbopkg -i rootqueue        # Install ROOT with it's ies
+sqg -p root -o root­queue   # Create a queue for ROOT with dependencies
+sbopkg -i rootqueue        # Install ROOT with its dependencies
 ```
 Remember, that the official recommendation for all slackbuilds (including ROOT) is that you
 chose the FULL INSTALL for Slackware.
@@ -263,7 +263,7 @@ The same instructions as [for Linux](#nixos_nix_nixpkgs) apply when running on m
 If your platform mounts [CVMFS](https://cernvm.cern.ch/portal/filesystem){:target="\_blank"}
 ROOT is directly available via [LCG releases](http://lcginfo.cern.ch/){:target="\_blank"}.
 
-ROOT installations with minimal external ies are available for Fedora, Ubuntu, CentOS7 and MacOS at:
+ROOT installations with minimal external dependencies are available for Fedora, Ubuntu, CentOS7 and MacOS at:
 
 ```
 /cvmfs/sft.cern.ch/lcg/app/releases/ROOT/<version>/<platform>
@@ -281,7 +281,7 @@ Make sure you use your system's default compiler, just like this ROOT build.
 
 ## Complete environment
 
-ROOT, Geant4 and many other packages with all their ies are available as LCG _views_:
+ROOT, Geant4 and many other packages with all their dependencies are available as LCG _views_:
 
 ```
 /cvmfs/sft.cern.ch/lcg/views/LCG_<version>/<platform>
@@ -322,7 +322,7 @@ For more instructions on running root's docker image, visit the **Get Started** 
 
 Users with a CERN computing account can simply connect to `lxplus.cern.ch` via SSH and start `root`: the latest stable version is installed as a normal system package.
 
-Note that certain features (e.g. multi-threading capabilities) are not available on `lxplus.cern.ch` (or, equivalently, `lxplus7.cern.ch`) due to incompatible versions of certain ROOT ies on CentOS7. You can use `lxplus8.cern.ch` to get access to CentOS8, where this limitation is not present.
+Note that certain features (e.g. multi-threading capabilities) are not available on `lxplus.cern.ch` (or, equivalently, `lxplus7.cern.ch`) due to incompatible versions of certain ROOT dependencies on CentOS7. You can use `lxplus8.cern.ch` to get access to CentOS8, where this limitation is not present.
 
 # Build from source
 
