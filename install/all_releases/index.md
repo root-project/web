@@ -4,7 +4,7 @@ layout: single-release
 toc: true
 toc_sticky: true
 sidebar:
-  nav: "releases"
+  nav: "getroot"
 ---
 
 # Release and Support Schedule
