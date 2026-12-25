@@ -23,12 +23,12 @@ The latest stable ROOT release is
 We distribute pre-compiled ROOT for several major Linux distributions as well as MacOS and (as a beta) Windows.
 The steps to install a pre-compiled binary are simple:
 
-1. Install all [required dependencies]({{'/install/dependencies' | relative_url}}) with the system package manager
+1. Install all [required dependencies]({{'/getroot/dependencies' | relative_url}}) with the system package manager
 2. [Download the release]({{'/install/all_releases' | relative_url}}) for the desired platform and ROOT version
 3. Unpack the archive
 4. Add the ROOT libraries and executables to your environment by sourcing the appropriate `thisroot.*` script. These setup scripts can be found in the ROOT binary release, in the `bin` directory.
 
-For example, on {% include root_stable_os %}, a user could execute the following bash commands to install ROOT v{% include root_stable_version %}, after installing all [required dependencies]({{'/install/dependencies' | relative_url}}):
+For example, on {% include root_stable_os %}, a user could execute the following bash commands to install ROOT v{% include root_stable_version %}, after installing all [required dependencies]({{'/getroot/dependencies' | relative_url}}):
 
 ```bash
 $ wget https://root.cern/download/{% include root_stable_sample %}
@@ -329,7 +329,7 @@ Note that certain features (e.g. multi-threading capabilities) are not available
 In case no other installation method is available, or if you want full control over the options ROOT is built with,
 it is possible to compile ROOT from source. See [Building ROOT from source]({{'/install/build_from_source' | relative_url}}) for detailed instructions.
 
-As a quick summary, after installing all [required dependencies]({{'/install/dependencies' | relative_url}}), ROOT can be compiled with these commands on most UNIX-like systems:
+As a quick summary, after installing all [required dependencies]({{'/getroot/dependencies' | relative_url}}), ROOT can be compiled with these commands on most UNIX-like systems:
 
 ```bash
 # The latest stable branch gets updated automatically on each release.
