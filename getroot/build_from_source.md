@@ -96,7 +96,7 @@ As it makes use of a C++ interpreter, ROOT has somewhat stricter requirements th
 The relevant cmake flag is [`CMAKE_CXX_STANDARD`](https://cmake.org/cmake/help/latest/variable/CMAKE_CXX_STANDARD.html){:target="_blank"}.
 For example, from the command line, the standard can be selected by passing one of (11, 14,) 17, 20, 23, ... such as `-DCMAKE_CXX_STANDARD=17`.
 Generally speaking, newer standards are only supported by newer ROOT versions.
-See also the [supported C++ standards in each ROOT version](https://root.cern/install/dependencies/#supported-compilers).
+See also the [supported C++ standards in each ROOT version](https://root.cern/getroot/dependencies/#supported-compilers).
 
 Also note that compatibility with compilers shipped with `devtoolset`s on CentOS or Red Hat is not guaranteed.
 
@@ -209,7 +209,7 @@ Here are some of the CMake variables that are used often, along with a brief exp
 | CMAKE_C_FLAGS             | STRING | Extra flags to use when compiling C source files.                                                                                                                                                                                 |
 | CMAKE_CXX_COMPILER        | PATH   | Full path to the C++ compiler.  Alternatively you can specify the environment variable CXX before invoking cmake                                                                                                                  |
 | CMAKE_CXX_FLAGS           | STRING | Extra flags to use when compiling C++ source files.                                                                                                                                                                               |
-| CMAKE_CXX_STANDARD        | STRING | Define the C++ standard version to use when building ROOT, and for the interpreter at runtime (see [supported C++ standards in each ROOT version](https://root.cern/install/dependencies/#supported-compilers))                   |
+| CMAKE_CXX_STANDARD        | STRING | Define the C++ standard version to use when building ROOT, and for the interpreter at runtime (see [supported C++ standards in each ROOT version](https://root.cern/getroot/dependencies/#supported-compilers))                   |
 | CMAKE_Fortran_COMPILER    | PATH   | Full path to the Fortran compiler. Alternatively you can specify the environment variable FC before invoking cmake                                                                                                                |
 | CMAKE_INSTALL_BINDIR      | PATH   | Install destination for user executables (bin)                                                                                                                                                                                    |
 | CMAKE_INSTALL_LIBDIR      | PATH   | Install destination for object code libraries (lib or lib64 or lib/<multiarch-tuple> on Debian)                                                                                                                                   |

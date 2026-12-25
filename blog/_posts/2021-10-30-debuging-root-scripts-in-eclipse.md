@@ -123,7 +123,7 @@ Building ROOT with Debug Symbols
 
 In this section we address the setup of ROOT libraries as a project in Eclipse IDE. Framework will be built with debug symbols. This allows for setting breakpoints in the ROOT code, inspecting memory and variable values during the program run.
 
-1. **Install dependencies**. Refer to [this page on ROOT website]({{ "/install/dependencies/" | relative_url}}) to satisfy the dependencies for your particular Linux distribution.
+1. **Install dependencies**. Refer to [this page on ROOT website]({{ "/getroot/dependencies/" | relative_url}}) to satisfy the dependencies for your particular Linux distribution.
 
 2. **Obtain the source code**. There are a few options here.
 
