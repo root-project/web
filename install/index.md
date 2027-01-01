@@ -12,8 +12,6 @@ ROOT is available on Linux, Mac, and Windows. To install it, we highly recommend
 1. Use a [package manager](#install-via-a-package-manager)
 2. Download a [pre-compiled binary](#download-a-pre-compiled-binary-distribution)
 
-Further ways to install ROOT on your computer are listed in the table of content on the right. Which one is best for you depends on your operating system and usage requirements.
-
 In all cases, make sure to always use the most recent ROOT release possible to get the latest bug fixes, features and quick user support.
 The latest stable ROOT release is
 [{% include root_stable_version %}]({% include root_stable_version_relative_url %}) ([about ROOT versioning scheme]({{ '/about/versioning' | relative_url }})).
