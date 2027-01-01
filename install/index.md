@@ -227,7 +227,7 @@ You can install it either by following the official slackbuilds
 [HOWTO](https://slackbuilds.org/howto/), or via `sbopkg` (need to be installed in advance):
 ```sh
 sqg -p root -o root­queue   # Create a queue for ROOT with dependencies
-sbopkg -i rootqueue        # Install ROOT with it's dependencies
+sbopkg -i rootqueue        # Install ROOT with its dependencies
 ```
 Remember, that the official recommendation for all slackbuilds (including ROOT) is that you
 chose the FULL INSTALL for Slackware.
@@ -327,7 +327,7 @@ Note that certain features (e.g. multi-threading capabilities) are not available
 # Build from source
 
 In case no other installation method is available, or if you want full control over the options ROOT is built with,
-it is possible to compile ROOT from source. See [Building ROOT from source]({{'/install/build_from_source' | relative_url}}) for detailed instructions.
+it is possible to compile ROOT from source. See [Building ROOT from source]({{'/getroot/build_from_source' | relative_url}}) for detailed instructions.
 
 As a quick summary, after installing all [required dependencies]({{'/getroot/dependencies' | relative_url}}), ROOT can be compiled with these commands on most UNIX-like systems:
 
